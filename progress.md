@@ -151,3 +151,101 @@ Date: 03 December 2026
 
 Status: Learning completed.
 
+
+
+
+
+\## Day 4 - Python Lists and Array Fundamentals
+
+
+
+Date: 04 December 2026
+
+
+
+\### Topics Completed
+
+
+
+\- \[x] Day 3 revision
+
+\- \[x] List fundamentals and indexing
+
+\- \[x] Direct and index-based traversal
+
+\- \[x] List methods
+
+\- \[x] Filtering elements
+
+\- \[x] Sum and average
+
+\- \[x] Maximum and minimum
+
+\- \[x] Linear search
+
+\- \[x] Counting occurrences
+
+\- \[x] Positive and negative infinity
+
+\- \[x] Second largest distinct element
+
+\- \[x] Reversing a list
+
+
+
+\### Practice
+
+
+
+\- Completed 13 practice exercises.
+
+\- Improved independent coding skills.
+
+\- Learned to handle duplicate and negative numbers.
+
+\- Practiced time and space complexity analysis.
+
+
+
+\### LeetCode Problems
+
+
+
+| Problem | Difficulty | Performance |
+
+|---------|------------|-------------|
+
+| 1480 - Running Sum of 1d Array | Easy | Independent logic with minor corrections |
+
+| 1295 - Find Numbers with Even Number of Digits | Easy | Independent logic with one correction |
+
+
+
+\### Overall Progress
+
+
+
+\- Learning Days Completed: 4
+
+\- Total LeetCode Solutions: 7
+
+\- Current Phase: Python and DSA Foundations
+
+
+
+\### Areas to Improve
+
+
+
+\- Indentation
+
+\- Variable updates
+
+\- Edge case analysis
+
+\- Independent algorithm development
+
+
+
+Status: Day 4 learning completed.
+
