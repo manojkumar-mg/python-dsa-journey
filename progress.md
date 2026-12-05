@@ -249,3 +249,21 @@ Date: 04 December 2026
 
 Status: Day 4 learning completed.
 
+## Day 5 - December 5, 2026
+
+- [x] Revised previously learned concepts
+- [x] Practiced nested loops and lists
+- [x] LeetCode 1672 - Richest Customer Wealth
+- [x] LeetCode 1365 - Smaller Numbers Than Current
+- [x] Documented approaches and complexities
+- [x] Recorded mistakes and improvements
+
+### Performance
+
+- Problem 1672: Independent algorithm with one correction.
+- Problem 1365: Solved with guidance.
+- Total LeetCode solutions developed: 9
+
+### Next Topic
+
+Strings and String Manipulation.
