@@ -267,3 +267,60 @@ Status: Day 4 learning completed.
 ### Next Topic
 
 Strings and String Manipulation.
+
+---
+
+## Day 6 - Python Strings
+
+Date: December 6, 2026
+
+### Topics Completed
+
+- [x] Revision of previous concepts
+- [x] String fundamentals
+- [x] String immutability
+- [x] Positive and negative indexing
+- [x] String operations
+- [x] String slicing
+- [x] String traversal
+- [x] Vowel and consonant counting
+- [x] String filtering
+- [x] Manual string reversal
+- [x] Palindrome checking
+- [x] Character frequency and positions
+
+### LeetCode Problems
+
+| Problem | Title | Difficulty | Solution |
+|---|---|---|---|
+| 1108 | Defanging an IP Address | Easy | Completed with explanation |
+| 2011 | Final Value of Variable After Performing Operations | Easy | Independent |
+
+### Performance
+
+- Theory assessment: 18/20
+- Practice problems: 6/6
+- Independent practice solutions: 5/6
+- LeetCode solutions: 2/2
+- Overall independent coding: 6/8
+- Cumulative LeetCode solutions: 11
+
+### Key Improvements
+
+- String manipulation.
+- Combining lists and strings.
+- Independent conditional logic.
+- Manual reversal and palindrome algorithms.
+- Translating problem statements into code.
+
+### Areas for Improvement
+
+- While loop termination conditions.
+- Careful reading of problem statements.
+- String case sensitivity.
+
+### Next Learning Goals
+
+- Important string methods.
+- Efficient string construction.
+- Additional string-based problem solving.
