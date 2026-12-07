@@ -324,3 +324,58 @@ Date: December 6, 2026
 - Important string methods.
 - Efficient string construction.
 - Additional string-based problem solving.
+
+---
+
+## Day 7 - LeetCode Practice
+
+Date: December 7, 2026
+
+### Topics Revised
+
+- String traversal
+- Membership operator
+- Counting
+- String concatenation
+- Conditional statements
+- Loop termination
+
+### Tasks Completed
+
+- [x] Revised previously learned string concepts
+- [x] Solved LeetCode 771
+- [x] Solved LeetCode 1816
+- [x] Documented approaches and complexities
+- [x] Completed daily problem-solving target
+
+### LeetCode Problems
+
+| Problem | Title | Difficulty | Approach |
+|---|---|---|---|
+| 771 | Jewels and Stones | Easy | Independent logic |
+| 1816 | Truncate Sentence | Easy | Guided approach |
+
+### Performance
+
+- Problems completed: 2/2
+- Independent solutions: 1/2
+- Guided solutions: 1/2
+- Daily coding target: 100%
+- Main improvement area: Indentation
+
+### Cumulative Progress
+
+- Learning sessions: 7
+- Total LeetCode solutions: 13
+
+### Academic Priority
+
+Regular DSA theory temporarily postponed due to
+semester examinations on December 8 and 9.
+
+Maintain two LeetCode problems per day and GitHub
+contributions until regular learning resumes.
+
+### Next Learning Topic
+
+Python string methods and efficient string construction.
