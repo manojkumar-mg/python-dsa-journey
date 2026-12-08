@@ -379,3 +379,60 @@ contributions until regular learning resumes.
 ### Next Learning Topic
 
 Python string methods and efficient string construction.
+
+---
+
+## Day 8 - LeetCode Practice
+
+Date: December 8, 2026
+
+### Topics Revised
+
+- Nested loops
+- String traversal
+- Counting spaces
+- Maximum value tracking
+- Running sum
+- Variable initialization
+- Conditional statements
+
+### Tasks Completed
+
+- [x] Revised previously learned Python concepts
+- [x] Solved LeetCode 2114
+- [x] Solved LeetCode 1732
+- [x] Documented approaches and complexities
+- [x] Completed daily coding target
+
+### LeetCode Problems
+
+| Problem | Title | Difficulty | Approach |
+|---|---|---|---|
+| 2114 | Maximum Number of Words Found in Sentences | Easy | Guided |
+| 1732 | Find the Highest Altitude | Easy | Guided |
+
+### Performance
+
+- Problems completed: 2/2
+- Independent solutions: 0/2
+- Guided solutions: 2/2
+- Daily coding target: 100%
+- Main improvement areas: Problem understanding,
+  variable initialization and indentation.
+
+### Cumulative Progress
+
+- Learning sessions: 8
+- Total LeetCode solutions: 15
+
+### Academic Priority
+
+Regular DSA theory temporarily postponed during
+semester examinations.
+
+Maintain two LeetCode problems per day and daily
+GitHub contributions.
+
+### Next Learning Topic
+
+Python string methods and efficient string construction.
