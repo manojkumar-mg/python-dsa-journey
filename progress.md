@@ -436,3 +436,74 @@ GitHub contributions.
 ### Next Learning Topic
 
 Python string methods and efficient string construction.
+
+---
+
+## Day 9 - LeetCode Practice
+
+Date: December 9, 2026
+
+### Topics Revised
+
+- List traversal
+- Counting consecutive elements
+- Counter resetting
+- Maximum value tracking
+- List methods
+- In-place modification
+- Algorithm optimization
+
+### Tasks Completed
+
+- [x] Revised previously learned Python concepts
+- [x] Solved LeetCode 485
+- [x] Studied optimized solution for LeetCode 283
+- [x] Documented approaches and complexities
+- [x] Completed daily coding target
+
+### LeetCode Problems
+
+| Problem | Title | Difficulty | Approach |
+|---|---|---|---|
+| 485 | Max Consecutive Ones | Easy | Independent logic |
+| 283 | Move Zeroes | Easy | Guided optimized solution |
+
+### Complexity
+
+| Problem | Time | Auxiliary Space |
+|---|---|---|
+| 485 | O(n) | O(1) |
+| 283 | O(n) | O(1) |
+
+### Performance
+
+- Problems completed: 2/2
+- Independent solutions: 1/2
+- Guided solutions: 1/2
+- Daily coding target: 100%
+
+### Improvements
+
+- Independently combined counting, resetting
+  and maximum tracking.
+- Understood in-place list modification.
+- Studied the difference between quadratic
+  and linear solutions.
+
+### Areas for Improvement
+
+- Indentation
+- List method usage
+- Independent algorithm optimization
+
+### Cumulative Progress
+
+- Learning sessions: 9
+- Total LeetCode solutions: 17
+
+### Next Learning Topic
+
+Python string methods and efficient string construction.
+
+Regular theory sessions will resume when ready.
+
