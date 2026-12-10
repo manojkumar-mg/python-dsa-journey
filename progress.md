@@ -251,24 +251,24 @@ Status: Day 4 learning completed.
 
 ## Day 5 - December 5, 2026
 
-- [x] Revised previously learned concepts
-- [x] Practiced nested loops and lists
-- [x] LeetCode 1672 - Richest Customer Wealth
-- [x] LeetCode 1365 - Smaller Numbers Than Current
-- [x] Documented approaches and complexities
-- [x] Recorded mistakes and improvements
+* \[x] Revised previously learned concepts
+* \[x] Practiced nested loops and lists
+* \[x] LeetCode 1672 - Richest Customer Wealth
+* \[x] LeetCode 1365 - Smaller Numbers Than Current
+* \[x] Documented approaches and complexities
+* \[x] Recorded mistakes and improvements
 
 ### Performance
 
-- Problem 1672: Independent algorithm with one correction.
-- Problem 1365: Solved with guidance.
-- Total LeetCode solutions developed: 9
+* Problem 1672: Independent algorithm with one correction.
+* Problem 1365: Solved with guidance.
+* Total LeetCode solutions developed: 9
 
 ### Next Topic
 
 Strings and String Manipulation.
 
----
+\---
 
 ## Day 6 - Python Strings
 
@@ -276,56 +276,56 @@ Date: December 6, 2026
 
 ### Topics Completed
 
-- [x] Revision of previous concepts
-- [x] String fundamentals
-- [x] String immutability
-- [x] Positive and negative indexing
-- [x] String operations
-- [x] String slicing
-- [x] String traversal
-- [x] Vowel and consonant counting
-- [x] String filtering
-- [x] Manual string reversal
-- [x] Palindrome checking
-- [x] Character frequency and positions
+* \[x] Revision of previous concepts
+* \[x] String fundamentals
+* \[x] String immutability
+* \[x] Positive and negative indexing
+* \[x] String operations
+* \[x] String slicing
+* \[x] String traversal
+* \[x] Vowel and consonant counting
+* \[x] String filtering
+* \[x] Manual string reversal
+* \[x] Palindrome checking
+* \[x] Character frequency and positions
 
 ### LeetCode Problems
 
-| Problem | Title | Difficulty | Solution |
-|---|---|---|---|
-| 1108 | Defanging an IP Address | Easy | Completed with explanation |
-| 2011 | Final Value of Variable After Performing Operations | Easy | Independent |
+|Problem|Title|Difficulty|Solution|
+|-|-|-|-|
+|1108|Defanging an IP Address|Easy|Completed with explanation|
+|2011|Final Value of Variable After Performing Operations|Easy|Independent|
 
 ### Performance
 
-- Theory assessment: 18/20
-- Practice problems: 6/6
-- Independent practice solutions: 5/6
-- LeetCode solutions: 2/2
-- Overall independent coding: 6/8
-- Cumulative LeetCode solutions: 11
+* Theory assessment: 18/20
+* Practice problems: 6/6
+* Independent practice solutions: 5/6
+* LeetCode solutions: 2/2
+* Overall independent coding: 6/8
+* Cumulative LeetCode solutions: 11
 
 ### Key Improvements
 
-- String manipulation.
-- Combining lists and strings.
-- Independent conditional logic.
-- Manual reversal and palindrome algorithms.
-- Translating problem statements into code.
+* String manipulation.
+* Combining lists and strings.
+* Independent conditional logic.
+* Manual reversal and palindrome algorithms.
+* Translating problem statements into code.
 
 ### Areas for Improvement
 
-- While loop termination conditions.
-- Careful reading of problem statements.
-- String case sensitivity.
+* While loop termination conditions.
+* Careful reading of problem statements.
+* String case sensitivity.
 
 ### Next Learning Goals
 
-- Important string methods.
-- Efficient string construction.
-- Additional string-based problem solving.
+* Important string methods.
+* Efficient string construction.
+* Additional string-based problem solving.
 
----
+\---
 
 ## Day 7 - LeetCode Practice
 
@@ -333,40 +333,40 @@ Date: December 7, 2026
 
 ### Topics Revised
 
-- String traversal
-- Membership operator
-- Counting
-- String concatenation
-- Conditional statements
-- Loop termination
+* String traversal
+* Membership operator
+* Counting
+* String concatenation
+* Conditional statements
+* Loop termination
 
 ### Tasks Completed
 
-- [x] Revised previously learned string concepts
-- [x] Solved LeetCode 771
-- [x] Solved LeetCode 1816
-- [x] Documented approaches and complexities
-- [x] Completed daily problem-solving target
+* \[x] Revised previously learned string concepts
+* \[x] Solved LeetCode 771
+* \[x] Solved LeetCode 1816
+* \[x] Documented approaches and complexities
+* \[x] Completed daily problem-solving target
 
 ### LeetCode Problems
 
-| Problem | Title | Difficulty | Approach |
-|---|---|---|---|
-| 771 | Jewels and Stones | Easy | Independent logic |
-| 1816 | Truncate Sentence | Easy | Guided approach |
+|Problem|Title|Difficulty|Approach|
+|-|-|-|-|
+|771|Jewels and Stones|Easy|Independent logic|
+|1816|Truncate Sentence|Easy|Guided approach|
 
 ### Performance
 
-- Problems completed: 2/2
-- Independent solutions: 1/2
-- Guided solutions: 1/2
-- Daily coding target: 100%
-- Main improvement area: Indentation
+* Problems completed: 2/2
+* Independent solutions: 1/2
+* Guided solutions: 1/2
+* Daily coding target: 100%
+* Main improvement area: Indentation
 
 ### Cumulative Progress
 
-- Learning sessions: 7
-- Total LeetCode solutions: 13
+* Learning sessions: 7
+* Total LeetCode solutions: 13
 
 ### Academic Priority
 
@@ -380,7 +380,7 @@ contributions until regular learning resumes.
 
 Python string methods and efficient string construction.
 
----
+\---
 
 ## Day 8 - LeetCode Practice
 
@@ -388,42 +388,42 @@ Date: December 8, 2026
 
 ### Topics Revised
 
-- Nested loops
-- String traversal
-- Counting spaces
-- Maximum value tracking
-- Running sum
-- Variable initialization
-- Conditional statements
+* Nested loops
+* String traversal
+* Counting spaces
+* Maximum value tracking
+* Running sum
+* Variable initialization
+* Conditional statements
 
 ### Tasks Completed
 
-- [x] Revised previously learned Python concepts
-- [x] Solved LeetCode 2114
-- [x] Solved LeetCode 1732
-- [x] Documented approaches and complexities
-- [x] Completed daily coding target
+* \[x] Revised previously learned Python concepts
+* \[x] Solved LeetCode 2114
+* \[x] Solved LeetCode 1732
+* \[x] Documented approaches and complexities
+* \[x] Completed daily coding target
 
 ### LeetCode Problems
 
-| Problem | Title | Difficulty | Approach |
-|---|---|---|---|
-| 2114 | Maximum Number of Words Found in Sentences | Easy | Guided |
-| 1732 | Find the Highest Altitude | Easy | Guided |
+|Problem|Title|Difficulty|Approach|
+|-|-|-|-|
+|2114|Maximum Number of Words Found in Sentences|Easy|Guided|
+|1732|Find the Highest Altitude|Easy|Guided|
 
 ### Performance
 
-- Problems completed: 2/2
-- Independent solutions: 0/2
-- Guided solutions: 2/2
-- Daily coding target: 100%
-- Main improvement areas: Problem understanding,
-  variable initialization and indentation.
+* Problems completed: 2/2
+* Independent solutions: 0/2
+* Guided solutions: 2/2
+* Daily coding target: 100%
+* Main improvement areas: Problem understanding,
+variable initialization and indentation.
 
 ### Cumulative Progress
 
-- Learning sessions: 8
-- Total LeetCode solutions: 15
+* Learning sessions: 8
+* Total LeetCode solutions: 15
 
 ### Academic Priority
 
@@ -437,7 +437,7 @@ GitHub contributions.
 
 Python string methods and efficient string construction.
 
----
+\---
 
 ## Day 9 - LeetCode Practice
 
@@ -445,65 +445,213 @@ Date: December 9, 2026
 
 ### Topics Revised
 
-- List traversal
-- Counting consecutive elements
-- Counter resetting
-- Maximum value tracking
-- List methods
-- In-place modification
-- Algorithm optimization
+* List traversal
+* Counting consecutive elements
+* Counter resetting
+* Maximum value tracking
+* List methods
+* In-place modification
+* Algorithm optimization
 
 ### Tasks Completed
 
-- [x] Revised previously learned Python concepts
-- [x] Solved LeetCode 485
-- [x] Studied optimized solution for LeetCode 283
-- [x] Documented approaches and complexities
-- [x] Completed daily coding target
+* \[x] Revised previously learned Python concepts
+* \[x] Solved LeetCode 485
+* \[x] Studied optimized solution for LeetCode 283
+* \[x] Documented approaches and complexities
+* \[x] Completed daily coding target
 
 ### LeetCode Problems
 
-| Problem | Title | Difficulty | Approach |
-|---|---|---|---|
-| 485 | Max Consecutive Ones | Easy | Independent logic |
-| 283 | Move Zeroes | Easy | Guided optimized solution |
+|Problem|Title|Difficulty|Approach|
+|-|-|-|-|
+|485|Max Consecutive Ones|Easy|Independent logic|
+|283|Move Zeroes|Easy|Guided optimized solution|
 
 ### Complexity
 
-| Problem | Time | Auxiliary Space |
-|---|---|---|
-| 485 | O(n) | O(1) |
-| 283 | O(n) | O(1) |
+|Problem|Time|Auxiliary Space|
+|-|-|-|
+|485|O(n)|O(1)|
+|283|O(n)|O(1)|
 
 ### Performance
 
-- Problems completed: 2/2
-- Independent solutions: 1/2
-- Guided solutions: 1/2
-- Daily coding target: 100%
+* Problems completed: 2/2
+* Independent solutions: 1/2
+* Guided solutions: 1/2
+* Daily coding target: 100%
 
 ### Improvements
 
-- Independently combined counting, resetting
-  and maximum tracking.
-- Understood in-place list modification.
-- Studied the difference between quadratic
-  and linear solutions.
+* Independently combined counting, resetting
+and maximum tracking.
+* Understood in-place list modification.
+* Studied the difference between quadratic
+and linear solutions.
 
 ### Areas for Improvement
 
-- Indentation
-- List method usage
-- Independent algorithm optimization
+* Indentation
+* List method usage
+* Independent algorithm optimization
 
 ### Cumulative Progress
 
-- Learning sessions: 9
-- Total LeetCode solutions: 17
+* Learning sessions: 9
+* Total LeetCode solutions: 17
 
 ### Next Learning Topic
 
 Python string methods and efficient string construction.
 
 Regular theory sessions will resume when ready.
+
+
+
+
+
+\---
+
+
+
+\## Day 10 - LeetCode Practice
+
+
+
+Date: December 10, 2026
+
+
+
+\### Topics Revised
+
+
+
+\- List indexing and traversal
+
+\- List append method
+
+\- String concatenation
+
+\- String comparison
+
+\- Boolean return values
+
+\- Sequential loops
+
+
+
+\### Tasks Completed
+
+
+
+\- \[x] Revised previously learned Python concepts
+
+\- \[x] Solved LeetCode 1470 independently
+
+\- \[x] Solved LeetCode 1662 with guidance
+
+\- \[x] Analyzed time and space complexity
+
+\- \[x] Documented approaches and lessons
+
+\- \[x] Completed daily coding target
+
+
+
+\### LeetCode Problems
+
+
+
+| Problem | Title | Difficulty | Approach |
+
+|---|---|---|---|
+
+| 1470 | Shuffle the Array | Easy | Independent |
+
+| 1662 | Check If Two String Arrays are Equivalent | Easy | Guided |
+
+
+
+\### Complexity Analysis
+
+
+
+| Problem | Time | Auxiliary Space |
+
+|---|---|---|
+
+| 1470 | O(n) | O(1), excluding output |
+
+| 1662 | O(N^2 + M^2) worst case | O(N + M) |
+
+
+
+\### Performance
+
+
+
+\- Problems completed: 2/2
+
+\- Independent solutions: 1/2
+
+\- Guided solutions: 1/2
+
+\- Final syntax corrections: 0
+
+\- Final indentation corrections: 0
+
+\- Daily coding target: 100%
+
+
+
+\### Improvements
+
+
+
+\- Solved Shuffle the Array independently.
+
+\- Correctly applied index offsets.
+
+\- Improved Python indentation and syntax.
+
+\- Implemented string comparison using separate loops.
+
+
+
+\### Areas for Improvement
+
+
+
+\- Understanding problem constraints.
+
+\- Identifying edge cases.
+
+\- Optimizing string concatenation.
+
+\- Independent algorithm development.
+
+
+
+\### Cumulative Progress
+
+
+
+\- Learning sessions: 10
+
+\- Total LeetCode solutions: 19
+
+
+
+\### Next Learning Topic
+
+
+
+Python string methods and efficient string construction.
+
+
+
+Regular theory sessions will resume when ready.
+
+
 
